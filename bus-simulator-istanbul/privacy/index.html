@@ -23,7 +23,9 @@ a { color: #1b5f72; }
 <ul>
   <li><strong>Tek kişilik oyun:</strong> Kayıt, e-posta ya da şifre istenmez. Hesap açmadıysan ilerlemen, altının, otobüslerin ve ayarların yalnızca senin cihazında saklanır, bizim sunucumuza gönderilmez.</li>
   <li><strong>Bulut kaydı:</strong> Şoför adıyla hesap açarsan oyun kaydının bir kopyası sunucumuzda saklanır: altının, kariyerin, otobüslerin ve filon, görevlerin, rozetlerin ve rekorların, yarım kalan seferin ve satın alma kayıtların (ürün, işlem numarası, tarih). Taşıma kodun ve kodla bağladığın cihazların kimlikleri yalnızca geri çevrilemeyen özet olarak tutulur. Ayarlar › Hesap › Bulut kaydı altından yedeklemeyi kapatabilirsin.</li>
+  <li><strong>Google ya da Apple ile giriş (isteğe bağlı):</strong> Android'de Google, iPhone'da Apple hesabınla giriş yapabilir, şoför hesabını ona bağlayabilirsin; bunu yapmadan da oynayabilirsin. Giriş yaparsan sunucumuzda Google ya da Apple'ın sana verdiği hesap numarasının geri çevrilemeyen özeti, hangisiyle bağlandığın ve bağlama tarihi saklanır. Google'ın gönderdiği giriş jetonunda adın, e-posta adresin ve profil resminin bağlantısı da bulunabilir; sunucumuz jetonu yalnızca girişi doğrulamak için o anda işler, bu bilgileri kullanmaz ve saklamaz. Apple'dan adını ve e-postanı istemeyiz. Apple ile girişte, hesabını sildiğinde Apple'daki izni de iptal edebilmek için Apple'ın verdiği bir yenileme jetonu şifreli olarak saklanır. Şifreni hiçbir zaman görmeyiz.</li>
   <li><strong>Çok oyunculu, sıralama ve şirket:</strong> Bunları kullanmak için bir şoför adı seçersin. Sunucumuzda rastgele bir oyuncu kimliği, cihazına özel rastgele bir giriş kimliği, şoför adın ve oturum anahtarın saklanır. Çevrimiçi yaptığın seferlerin hattı, tarihi, puanı ve dakikliği ile varsa üye olduğun şirket ve ona katkın da tutulur. E-posta ya da şifre istenmez.</li>
+  <li><strong>Günlük kullanım sayımı:</strong> Hesabın varsa sunucumuz oyunu açtığın günleri, telefonunun Android mi iPhone mu olduğunu ve oyun sürümünü kaydeder; kaç kişinin oynadığını ve hangi sürümlerin kullanıldığını görmek için. Bu kayıtlar 90 gün sonra silinir.</li>
   <li><strong>Reklam verileri:</strong> Reklamlar Google AdMob ile gösterilir. AdMob cihaz bilgisi, reklam kimliği, IP adresi ve yaklaşık konum gibi verileri işleyebilir. Avrupa Ekonomik Alanı ve Birleşik Krallık'ta oyun açılışta Google'ın izin penceresini gösterir; kişiselleştirilmiş reklam yalnızca izin verirsen gösterilir.</li>
   <li><strong>Kullanım ve çökme verileri:</strong> Oyunu düzeltmek ve dengelemek için Google Firebase ile hangi hatların oynandığı ve seferlerin nasıl bittiği gibi oyun olayları, cihaz modeli, işletim sistemi sürümü, uygulama kimliği ve çökme raporları toplanabilir.</li>
   <li><strong>Bildirimler:</strong> İzin verirsen, bildirim gönderebilmek için Firebase cihazına bir bildirim kimliği verir. İzni telefonunun ayarlarından istediğin zaman geri alabilirsin.</li>
@@ -37,21 +39,24 @@ a { color: #1b5f72; }
 <p>Uygunsuz bir adı ya da davranışı oyun içinden bildirebilirsin. Bildirim, bildirilen oyuncunun o anki adıyla birlikte incelenmek üzere saklanır. Bir oyuncuyu engellediğinde bu bilgi yalnızca kendi cihazında tutulur.</p>
 
 <h2>Verileri neden kullanıyoruz</h2>
-<p>Reklam göstermek (isteğe bağlı ödüllü videolar ve seyrek geçiş reklamları), satın aldıklarını teslim etmek ve geri yükleyebilmen, çok oyunculu oynayabilmen, hataları bulup oyunu iyileştirmek ve izin verdiysen bildirim göndermek için. Verilerini satmıyoruz.</p>
+<p>Reklam göstermek (isteğe bağlı ödüllü videolar ve seyrek geçiş reklamları), satın aldıklarını teslim etmek ve geri yükleyebilmen, çok oyunculu oynayabilmen, hesabını Google ya da Apple ile bağladıysan telefonun değişse ya da sıfırlansa da hesabına ve bulut kaydına dönebilmen, hataları bulup oyunu iyileştirmek ve izin verdiysen bildirim göndermek için. Verilerini satmıyoruz.</p>
 
 <h2>Hizmet sağlayıcılar</h2>
 <ul>
   <li><strong>Google AdMob ve Google kullanıcı mesajları (UMP):</strong> Reklamlar ve reklam izni. Ayrıntılar: https://policies.google.com/privacy</li>
   <li><strong>Google Firebase:</strong> Kullanım ölçümü, çökme raporları, uzaktan ayar ve bildirimler. Ayrıntılar: https://firebase.google.com/support/privacy</li>
   <li><strong>RevenueCat:</strong> Uygulama içi satın alma kayıtları. Ayrıntılar: https://www.revenuecat.com/privacy</li>
+  <li><strong>Google ve Apple ile giriş:</strong> Yalnızca bu girişi kullanırsan kimliğini doğrular. Ayrıntılar: https://policies.google.com/privacy ve https://www.apple.com/legal/privacy/</li>
   <li><strong>Google Play ve App Store:</strong> Ödeme ve uygulama dağıtımı.</li>
 </ul>
 
 <h2>Saklama ve silme</h2>
 <p>Cihazındaki oyun kaydı, oyunu silince silinir. Hesabın ve bulut kaydın sen silene kadar saklanır; yedeklemeyi kapatmak eski kopyayı silmez, onu silmek için hesabını sil. Satın alma, kullanım ve çökme kayıtlarının silinmesini istersen contact@muharremyildirim.net adresine yaz.</p>
+<p>Google ya da Apple bağlantısının kaydı, bağlantıyı kaldırana ya da hesabını silene kadar saklanır. Bağlantıyı Ayarlar › Hesap › Bulut kaydı ekranındaki "Kaldır" ile kaldırabilirsin; hesabın ve kaydın durur, bağlantının sunucudaki kaydı silinir. Oturumu kapatmak ya da izni Google veya Apple hesabının ayarlarından kaldırmak sunucumuzdaki hesabını ve kaydını silmez.</p>
+<p>Giriş yaptığın Google ya da Apple kimliği başka bir şoför hesabına bağlıysa oyun önce sorar. O hesaba geçmeyi onaylarsan bu telefondaki misafir hesabı, başka bir telefona ya da kimliğe bağlı değilse, sunucudaki verileriyle birlikte silinir.</p>
 
 <h2 id="hesap-silme">Hesabını silmek</h2>
-<p>Oyunda Ayarlar › Hesap › "Hesabımı sil" ile hesabın ve sunucudaki verilerin (şoför adı, kimlikler, oturumlar, seferler, sıralama, şirket üyeliği, bildirimler, bulut kaydı) hemen silinir. Cihazındaki oyun kaydı kalır.</p>
+<p>Oyunda Ayarlar › Hesap › "Hesabı sil" ile hesabın ve sunucudaki verilerin (şoför adı, kimlikler, oturumlar, seferler, sıralama, şirket üyeliği, bildirimler, bulut kaydı, Google ya da Apple bağlantısı) hemen silinir. Apple ile bağlandıysan Apple'a izni iptal etmesi için istek de gönderilir. Google'daki izni istersen Google Hesabı ayarlarındaki "Üçüncü taraf bağlantıları" bölümünden kaldırabilirsin. Cihazındaki oyun kaydı kalır.</p>
 <p>Oyuna erişemiyorsan contact@muharremyildirim.net adresine şoför adını (ör. Ece#4821) yazarak hesabının silinmesini isteyebilirsin; 30 gün içinde silinir.</p>
 
 <h2>Çocuklar</h2>
@@ -71,7 +76,9 @@ a { color: #1b5f72; }
 <ul>
   <li><strong>Single player:</strong> No sign-up, email or password. Unless you create an account, your progress, gold, buses and settings are stored only on your device and are not sent to our server.</li>
   <li><strong>Cloud save:</strong> If you create an account with a driver name, a copy of your saved game is stored on our server: gold, career, buses and fleet, tasks, badges and records, an unfinished run and your purchase records (product, transaction number, date). Your transfer code and the identifiers of devices linked with it are kept only as irreversible hashes. You can turn backups off in Settings › Account › Cloud save.</li>
+  <li><strong>Sign in with Google or Apple (optional):</strong> You can sign in with your Google Account on Android or your Apple Account on iPhone and link your driver account to it; you can also play without doing this. If you sign in, our server stores an irreversible hash of the account number Google or Apple assigns to you, which of the two you used and the date you linked it. The sign-in token sent by Google may also contain your name, email address and a link to your profile picture; our server processes the token only at that moment to verify the sign-in and does not use or store these details. We do not ask Apple for your name or email. With Apple, we also store a refresh token issued by Apple, in encrypted form, so that we can revoke the permission at Apple when you delete your account. We never see your password.</li>
   <li><strong>Multiplayer, leaderboard and company:</strong> To use these you choose a driver name. Our server stores a random player ID, a random sign-in ID specific to your device, your driver name and a session key. It also keeps the line, date, score and punctuality of the runs you make online and, if you join one, your company and your contribution to it. No email or password is required.</li>
+  <li><strong>Daily use count:</strong> If you have an account, our server records the days you open the game, whether your phone is Android or iPhone, and the game version, so we can see how many people play and which versions are in use. These records are deleted after 90 days.</li>
   <li><strong>Advertising data:</strong> Ads are served by Google AdMob, which may process device information, the advertising ID, IP address and approximate location. In the European Economic Area and the United Kingdom the game shows Google's consent form at launch; personalized ads are shown only with your consent.</li>
   <li><strong>Usage and crash data:</strong> To fix and balance the game, Google Firebase may collect game events such as which lines are played and how runs end, device model, operating system version, an app instance ID and crash reports.</li>
   <li><strong>Notifications:</strong> If you allow them, Firebase gives your device a notification ID so that we can send notifications. You can withdraw permission in your phone's settings at any time.</li>
@@ -85,21 +92,24 @@ a { color: #1b5f72; }
 <p>You can report an offensive name or behaviour in the game. The report is stored together with the reported player's name at that moment so we can review it. When you block a player, this is stored only on your own device.</p>
 
 <h2>Why we use data</h2>
-<p>To show ads (optional rewarded videos and occasional interstitials), to deliver and restore your purchases, to let you play multiplayer, to find errors and improve the game and, if you allow it, to send notifications. We do not sell your data.</p>
+<p>To show ads (optional rewarded videos and occasional interstitials), to deliver and restore your purchases, to let you play multiplayer, to let you get back to your account and cloud save after changing or resetting your phone if you linked Google or Apple, to find errors and improve the game and, if you allow it, to send notifications. We do not sell your data.</p>
 
 <h2>Service providers</h2>
 <ul>
   <li><strong>Google AdMob and Google User Messaging Platform:</strong> Ads and ad consent. Details: https://policies.google.com/privacy</li>
   <li><strong>Google Firebase:</strong> Usage measurement, crash reports, remote settings and notifications. Details: https://firebase.google.com/support/privacy</li>
   <li><strong>RevenueCat:</strong> In-app purchase records. Details: https://www.revenuecat.com/privacy</li>
+  <li><strong>Google and Apple sign-in:</strong> Verify your identity, only if you use this sign-in. Details: https://policies.google.com/privacy and https://www.apple.com/legal/privacy/</li>
   <li><strong>Google Play and the App Store:</strong> Payments and app distribution.</li>
 </ul>
 
 <h2>Retention and deletion</h2>
 <p>The saved game on your device is removed when you uninstall the game. Your account and cloud save are kept until you delete them; turning backups off does not erase the existing copy, delete your account to remove it. To request deletion of purchase, usage or crash records, email contact@muharremyildirim.net.</p>
+<p>The record of your Google or Apple link is kept until you remove the link or delete your account. You can remove the link with "Unlink" under Settings › Account › Cloud save; your account and save stay, and the record of the link is deleted from our server. Signing out, or removing the permission in your Google or Apple account settings, does not delete your account and data on our server.</p>
+<p>If the Google or Apple identity you sign in with is already linked to another driver account, the game asks first. If you agree to switch to that account, the guest account on this phone is deleted together with its data on our server, unless another phone or identity is linked to it.</p>
 
 <h2 id="delete-account">Deleting your account</h2>
-<p>In the game, go to Settings › Account › "Delete my account" to delete your account and its data on our server (driver name, IDs, sessions, runs, leaderboard entries, company membership, reports, cloud save) immediately. The saved game on your device stays.</p>
+<p>In the game, go to Settings › Account › "Delete account" to delete your account and its data on our server (driver name, IDs, sessions, runs, leaderboard entries, company membership, reports, cloud save, Google or Apple link) immediately. If you linked Apple, we also send Apple a request to revoke the permission. You can remove the permission at Google under "Third-party connections" in your Google Account settings if you wish. The saved game on your device stays.</p>
 <p>If you can't open the game, email contact@muharremyildirim.net with your driver name (e.g. Ece#4821) and we will delete your account within 30 days.</p>
 
 <h2>Children</h2>
